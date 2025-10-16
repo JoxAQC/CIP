@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "route-qhapaq-nan",
+      "description": "A view of the ancient Qhapaq Ñan trail in the Andes.",
+      "imageUrl": "https://picsum.photos/seed/qhapaq-nan/600/400",
+      "imageHint": "inca trail"
+    },
+    {
+      "id": "route-lago-titicaca",
+      "description": "A serene view of Lake Titicaca with traditional reed boats.",
+      "imageUrl": "https://picsum.photos/seed/titicaca/600/400",
+      "imageHint": "lake titicaca"
+    },
+    {
+      "id": "route-canon-tinajani",
+      "description": "The impressive rock formations of the Tinajani Canyon.",
+      "imageUrl": "https://picsum.photos/seed/tinajani/600/400",
+      "imageHint": "rock formations"
+    },
+    {
+      "id": "route-sillustani",
+      "description": "The ancient burial towers (chullpas) of Sillustani near Lake Umayo.",
+      "imageUrl": "https://picsum.photos/seed/sillustani/600/400",
+      "imageHint": "ancient ruins"
+    },
+    {
+      "id": "route-isla-taquile",
+      "description": "A local weaver on Taquile Island, known for its textile art.",
+      "imageUrl": "https://picsum.photos/seed/taquile/600/400",
+      "imageHint": "local weaver"
+    },
+    {
+      "id": "route-reserva-vicunas",
+      "description": "Vicuñas grazing in their natural habitat in a Puno reserve.",
+      "imageUrl": "https://picsum.photos/seed/vicunas/600/400",
+      "imageHint": "vicuna herd"
+    },
+    {
+      "id": "map-placeholder",
+      "description": "A placeholder image for a map.",
+      "imageUrl": "https://picsum.photos/seed/map-placeholder/800/600",
+      "imageHint": "topographic map"
+    },
+    {
+      "id": "qr-code-placeholder",
+      "description": "A placeholder for a QR code.",
+      "imageUrl": "https://picsum.photos/seed/qrcode/300/300",
+      "imageHint": "qr code"
+    }
+  ]
 }
